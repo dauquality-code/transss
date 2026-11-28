@@ -1,0 +1,6 @@
+{
+  "name": "DotSolve — Trợ lý Trắc nghiệm Nổi Android & Gemini",
+  "description": "Công cụ cấu hình, giả lập tương tác và xuất mã nguồn ứng dụng Android nút chấm tròn nổi chụp màn hình cache, đè giữ gửi Gemini xoay vòng API key và tự động chuyển model giải trắc nghiệm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
